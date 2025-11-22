@@ -1,4 +1,4 @@
-export  interface IOption {
+export interface IOption {
     id: string;
     text: string;
 };
@@ -10,7 +10,7 @@ export interface IQuestion {
     correctAnswerId: string;
 };
 
-export interface IAnswer {
-    id: string;
+export type TSavedAnswer = {
+    answerId: string;
     isCorrect: boolean;
-}
+};
